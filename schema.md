@@ -36,38 +36,46 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `question_body`      | string    | not null                       |
 | `question_type`      | string    | not null                       |
 | `active`             | boolean   | not null                       |
 | `group_id`           | integer   | not null, indexed, foreign key |
+| `next_id`            | integer   | not null, indexed, foreign key |
+| `previous_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `group_id` references `groups`
++ `previous_id` references `questions` 
++ `next_id` references `questions`
 + index on `group_id`
   
-## `responses`
+## `answers`
 | column name            | data type | details                        |
 |:-----------------------|:---------:|:-------------------------------|
 | `id`                   | integer   | not null, primary key          |
-| `response_body`        | string    | not null                       |
-| `possible_response_id` | integer   | not null, indexed, foreign key |   
+| `answer_body`          | string    | not null                       |
+| `choice_id`            | integer   | not null, indexed, foreign key |   
 | `cookie_session_token` | string    | not null, indexed, unique      |          
 | `created_at`           | datetime  | not null                       |
 | `updated_at`           | datetime  | not null                       |
 
-+ `possible_response_id` references `possible_responses` 
-+ index on `possible_response_id` 
-+ index on `session_token, unique: true`
++ `choice_id` references `choices` 
++ index on `choice_id` 
++ index on `cookie_session_token, unique: true`
 
-## `possible_responses`
+## `choices`
 | column name               | data type | details                        |
 |:--------------------------|:---------:|:-------------------------------|
 | `id`                      | integer   | not null, primary key          |
-| `possible_responses_body` | string    | not null                       |
-| `question_id`             | integer   | not null, indexed, foreign key |           
+| `choice_body`             | string    | not null                       |
+| `question_id`             | integer   | not null, indexed, foreign key |   
+| `next_id`                 | integer   | not null, indexed, foreign key |
+| `previous_id`             | integer   | not null, indexed, foreign key |        
 | `created_at`              | datetime  | not null                       |
 | `updated_at`              | datetime  | not null                       |
 
 + `question_id` references `questions` 
++ `previous_id` references `choices` 
++ `next_id` references `choices` 
 + index on `question_id, unique: true`
