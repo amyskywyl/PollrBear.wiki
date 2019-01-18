@@ -23,14 +23,11 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
-| `question_id`        | integer   | not null, indexed, foreign key |   
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-+ `question_id` references `questions`
 + index on `user_id`
-+ index on `question_id`
   
 ## `questions`
 | column name          | data type | details                        |
