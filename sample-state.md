@@ -1,80 +1,116 @@
 ```js
 {
   entities: {
+    groups: {
+      1: {
+        id: 1,
+        title: "presentation",
+        userId: 11
+      },
+      2: {
+        id: 2,
+        title: "ungrouped",
+        userId: 25
+      }
     questions: {
       1: {
         id: 1,
-        body: "If you were an animal, which one would you be?",
-        authorId: 11
+        questionBody: "If you were an animal, which one would you be?",
+        nextId: 3,
+        previousId: null,
+        groupId: 1,
+        userId: 11
       },
       2: {
         id: 2,
-        body: "Which flavor of ice cream best represents you?",
-        authorId: 25
+        questionBody: "Which flavor of ice cream best represents you?",
+        nextId: null,
+        previousId: null,
+        groupId: 2
+        userId: 25
       },
       3: {
         id: 3,
-        body: "Do you think there are ghosts?",
-        authorId: 11
+        questionBody: "Do you think there are ghosts?",
+        nextId: null,
+        previousId: 1,
+        groupId: 1,
+        userId: 11
       }
     },
-    possibleResponses: {
+    choices: {
       1: {
         id: 1,
-        body: "bear",
+        choiceBody: "bear",
+        nextId: 2,
+        previousId: null,
         questionId: 1
       },
       2: {
         id: 2,
-        body: "cat",
+        choiceBody: "cat",
+        nextId: 3,
+        previousId: 1,
         questionId: 1
       },
       3: {
         id: 3,
-        body: "dog",
+        choiceBody: "dog",
+        nextId: null,
+        previousId: 2,
         questionId: 1
       }
       4: {
         id: 1,
-        body: "matcha",
+        choiceBody: "matcha",
+        nextId: 2,
+        previousId: null,
         questionId: 2
       },
       5: {
         id: 2,
-        body: "chocolate",
+        choiceBody: "chocolate",
+        nextId: 3,
+        previousId: 2,
         questionId: 2
       },
       6: {
         id: 3,
-        body: "vanilla",
+        choiceBody: "vanilla",
+        nextId: null,
+        previousId: 2,
         questionId: 2
       }
       7: {
         id: 1,
-        body: "yes",
+        choiceBody: "yes",
+        nextId: 2,
+        previousId: null,
         questionId: 3
       },
       8: {
         id: 2,
-        body: "no",
+        choiceBody: "no",
+        nextId: null,
+        previousId: 1,
         questionId: 3
       }
     },
-    responses: {
+    answers: {
       1: {
         id: 1,
-        body: "bear",
-        possibleResponseId: 1
+        answerBody: "bear",
+        choiceId: 1
       },
       2: {
         id: 2,
-        body: "matcha",
-        possibleResponseId: 4
+        answerBody: "matcha",
+        choiceId: 4
       },
       3: {
         id: 3,
-        body: "no",
-        possibleResponseId: 8
+        answerBody: "no",
+        choiceId: 8
       }
     users: {
       11: {
