@@ -7,7 +7,7 @@ Poll'r Bear, a Poll Everywhere clone, is a survey application that allows users 
 ### 2. New account creation, login, and guest/demo login (01/23/2019, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (creating questions & answers)
 
 ### 3. Questions (01/25/2019, 2 days)
   + Logged in users can create questions
