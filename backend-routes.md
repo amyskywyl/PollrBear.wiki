@@ -14,12 +14,19 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `polls`
-+ `GET /api/polls` - returns relevant polls (filtered by `data`/`params`)
-+ `GET /api/polls/:id` - returns poll
-+ `POST /api/polls` - creates a poll
-+ `PATCH /api/polls/:id` - edit a poll
-+ `DELETE /api/polls/:id` - remove a poll
+### `groups`
++ `GET /api/groups` - returns relevant groups (filtered by `data`/`params`)
++ `GET /api/groups/:id` - returns group
++ `POST /api/groups` - creates a group
++ `PATCH /api/groups/:id/edit` - edit a group
++ `DELETE /api/groups/:id` - remove a group
+
+### `questions`
++ `GET /api/questions` - returns relevant questions (filtered by `data`/`params`)
++ `GET /api/questions/:id` - returns question
++ `POST /api/questions` - creates a question
++ `PATCH /api/questions/:id/edit` - edit a question
++ `DELETE /api/questions/:id` - remove a question
 
 ### `answers`
 + `POST /api/polls/:poll_id/answers` - create an answer
