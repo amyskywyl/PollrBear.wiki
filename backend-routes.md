@@ -22,13 +22,18 @@
 + `DELETE /api/groups/:id` - remove a group
 
 ### `questions`
-+ `GET /api/questions` - returns relevant questions (filtered by `data`/`params`)
-+ `GET /api/questions/:id` - returns question
-+ `POST /api/questions` - creates a question
-+ `PATCH /api/questions/:id/edit` - edit a question
-+ `DELETE /api/questions/:id` - remove a question
++ `GET /api/:group_id/questions` - returns relevant questions (filtered by `data`/`params`)
++ `GET /api/:group_id/:id` - returns question
++ `POST /api/:group_id/questions` - creates a question
++ `PATCH /api/:group_id/:id/edit` - edit a question
++ `DELETE /api/:group_id/:id` - remove a question
+
+### `choices`
++ `POST /api/choices` - create a choice
++ `PATCH /api/choices/:id/edit` - update a choice
++ `DELETE /api/choices/:id` - remove a choice
 
 ### `answers`
-+ `POST /api/polls/:poll_id/answers` - create an answer
-+ `PATCH /api/polls/:poll_id/answers/:id` - update an answer
-+ `DELETE /api/polls/:poll_id/answers/:id` - remove an answer
++ `POST /api/answers` - create an answer
++ `PATCH /api/answers/:id/edit` - update an answer
++ `DELETE /api/answers/:id` - remove an answer
