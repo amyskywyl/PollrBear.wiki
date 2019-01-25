@@ -37,8 +37,8 @@
 | `question_type`      | string    | not null                       |
 | `active`             | boolean   | not null                       |
 | `group_id`           | integer   | not null, indexed, foreign key |
-| `next_id`            | integer   | not null, indexed, foreign key |
-| `previous_id`        | integer   | not null, indexed, foreign key |
+| `next_id`            | integer   | indexed, foreign key           |
+| `previous_id`        | integer   | indexed, foreign key           |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
